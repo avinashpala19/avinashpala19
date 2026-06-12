@@ -1,80 +1,86 @@
 
 
-<div align="center">
+<!-- ========================= -->
+<!--        HERO SECTION       -->
+<!-- ========================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:A855F7&text=Avinash%20Pala&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:4F46E5,25:6D28D9,50:7C3AED,75:8B5CF6,100:4F46E5&text=AVINASH%20PALA&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%20Engineer%20%7C%20Researcher%20%7C%20Software%20Developer&descAlignY=60" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Artificial+Intelligence+Engineer;Machine+Learning+Researcher;Full-Stack+Developer;Published+Author+%7C+Open-Source+Contributor;Building+Scalable+AI+Systems+for+Real-World+Impact"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=1000&lines=Artificial+Intelligence+Engineer;Machine+Learning+%26+Deep+Learning+Researcher;Published+Author+%7C+Open+Source+Contributor;Building+Scalable+AI+Systems;Software+Engineer+with+an+AI-First+Mindset" />
+</p>
 
-<br>
+<p align="center">
 
-![](https://img.shields.io/badge/B.Tech-Artificial%20Intelligence-blueviolet?style=for-the-badge)
-![](https://img.shields.io/badge/CGPA-8.11-success?style=for-the-badge)
-![](https://img.shields.io/badge/Published-Researcher-purple?style=for-the-badge)
-![](https://img.shields.io/badge/AWS-Cloud%20Practitioner-orange?style=for-the-badge)
+  <img src="https://img.shields.io/badge/B.Tech-AI%20Engineering-6D28D9?style=for-the-badge" />
 
-<br>
+  <img src="https://img.shields.io/badge/Published-Researcher-8B5CF6?style=for-the-badge" />
 
-![](https://img.shields.io/badge/Location-Bangalore,%20India-4F46E5?style=for-the-badge)
-![](https://img.shields.io/badge/Open%20To-AI%20Engineering%20Internships-A855F7?style=for-the-badge)
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-4F46E5?style=for-the-badge" />
 
-<br><br>
+</p>
 
-<a href="https://linkedin.com/in/avinash-pala-033241227">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Location-Bangalore,%20India-4F46E5?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+
+</p>
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/avinash-pala-033241227">
+<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:avinashpala19@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/avinashpala19">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br><br>
+</p>
 
-![](https://komarev.com/ghpvc/?username=avinashpala19&style=for-the-badge&color=blueviolet)
-![](https://img.shields.io/github/followers/avinashpala19?style=for-the-badge&color=7C3AED)
-![](https://img.shields.io/github/stars/avinashpala19?affiliations=OWNER&style=for-the-badge&color=A855F7)
+<p align="center">
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=avinashpala19&style=for-the-badge&color=7C3AED"/>
+
+<img src="https://img.shields.io/github/followers/avinashpala19?style=for-the-badge&color=7C3AED"/>
+
+<img src="https://img.shields.io/github/stars/avinashpala19?style=for-the-badge&color=7C3AED"/>
+
+</p>
 
 ---
 
 # About Me
 
-I am **Avinash Pala**, an Artificial Intelligence Engineering student passionate about building intelligent, scalable, and impactful software systems.
+I am **Avinash Pala**, an Artificial Intelligence Engineering student passionate about building intelligent systems that combine **Machine Learning, Deep Learning, Software Engineering, Data Science, and Scalable Infrastructure**.
 
-My work spans:
+My work spans across:
 
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Full-Stack Development
-- Data Engineering
-- Cloud Computing
-- Research & Innovation
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Data Analytics & Predictive Modeling
+- Graph Analytics & Fraud Detection
+- Biomedical AI
+- Smart Grid Optimization
+- Cloud Computing & MLOps
+- Software Engineering & System Design
 
-I enjoy transforming complex data into intelligent systems that solve real-world challenges in domains such as:
-
-- Healthcare AI
-- Smart Grids
-- Financial Fraud Detection
-- Carbon-Aware Computing
-- Computer Vision
-- Predictive Analytics
-
-As a published researcher and competitive problem solver, I focus on combining strong engineering principles with modern AI technologies to create production-ready solutions.
+I enjoy transforming research ideas into production-grade systems while focusing on scalability, performance, maintainability, and business impact.
 
 ### Open To
 
-- AI/ML Engineering Internships
-- Software Development Engineering Roles
-- Research Collaborations
+- AI Engineer Roles
+- Machine Learning Engineer Internships
+- Software Development Engineer (SDE) Roles
+- Research Internships
 - Open Source Contributions
-- Hackathons
-- AI Product Development
+- AI Product Development Opportunities
 
 ---
 
@@ -84,7 +90,7 @@ As a published researcher and competitive problem solver, I focus on combining s
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,sql"/>
+<img src="https://skillicons.dev/icons?i=python,c,java,sql"/>
 
 </p>
 
@@ -92,7 +98,7 @@ As a published researcher and competitive problem solver, I focus on combining s
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react"/>
 
 </p>
 
@@ -100,7 +106,7 @@ As a published researcher and competitive problem solver, I focus on combining s
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb"/>
+<img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb"/>
 
 </p>
 
@@ -108,7 +114,7 @@ As a published researcher and competitive problem solver, I focus on combining s
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,tensorflow,pytorch"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,jupyter,tensorflow,pytorch"/>
 
 </p>
 
@@ -118,16 +124,15 @@ As a published researcher and competitive problem solver, I focus on combining s
 
 | Domain | Proficiency | Details |
 |----------|------------|----------|
-| Machine Learning | Advanced | Predictive Modeling, Classification, Regression |
-| Deep Learning | Advanced | CNNs, Neural Networks, Multi-Omics Learning |
+| Machine Learning | Advanced | Regression, Classification, Ensemble Learning |
+| Deep Learning | Advanced | CNNs, Neural Networks, TensorFlow, PyTorch |
 | Computer Vision | Intermediate | Image Processing, Feature Extraction |
-| Data Science | Advanced | Pandas, NumPy, Visualization |
-| Generative AI | Intermediate | Vision-Language Models, PEFT, LoRA |
-| MLOps | Intermediate | Model Deployment, Docker, Cloud |
-| Optimization | Advanced | Convex Optimization, Smart Grid Systems |
-| Graph Analytics | Advanced | Dynamic Graph Processing, Fraud Detection |
-| Healthcare AI | Advanced | Pediatric Cancer Gene Prediction |
-| Statistical Learning | Advanced | Forecasting, Hypothesis Testing |
+| Predictive Analytics | Advanced | Forecasting & Statistical Learning |
+| Data Science | Advanced | NumPy, Pandas, Visualization |
+| Graph Analytics | Advanced | Dynamic Graph Processing |
+| Biomedical AI | Intermediate | Multi-Omics Integration |
+| Optimization | Advanced | Convex Optimization & Smart Grids |
+| Research Engineering | Advanced | Experimental Design & Evaluation |
 
 ---
 
@@ -136,125 +141,90 @@ As a published researcher and competitive problem solver, I focus on combining s
 <details>
 <summary><b>Carbon-Aware Serverless Scheduling Framework</b></summary>
 
-### Overview
+### Description
 
-Designed a carbon-aware workload scheduling framework using machine learning and optimization techniques to reduce emissions in cloud environments.
+Built a carbon-aware workload scheduler using machine learning and optimization techniques to reduce cloud emissions while maintaining SLA performance.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, TensorFlow, LSTM, Ridge Regression |
-| Scale | Multi-region cloud workload scheduling |
-| Performance | 52% CO₂ reduction |
-| Security | SLA-aware execution |
+| Metric | Details |
+|---------|---------|
+| Stack | Python, TensorFlow, LSTM |
+| Scale | Multi-region Grid Forecasting |
+| Performance | 52% CO₂ Reduction |
+| Security | Secure Workload Scheduling |
 | Impact | Sustainable Cloud Computing |
 | Repository | Coming Soon |
-
-#### Highlights
-
-- Carbon intensity forecasting
-- Multi-objective optimization
-- SLA preservation
-- Cost-aware scheduling
 
 </details>
 
 <details>
 <summary><b>Dynamic Graph Stream Processing for Fraud Detection</b></summary>
 
-### Overview
+### Description
 
-Built a real-time graph processing engine for anomaly detection in financial transaction networks.
+Real-time graph analytics engine designed for anomaly detection in financial transaction networks.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, Graph Analytics |
-| Scale | High-throughput transaction streams |
-| Performance | 35% latency reduction |
-| Security | Fraud detection framework |
-| Impact | Financial Security Systems |
+| Metric | Details |
+|---------|---------|
+| Stack | Python, Graph Algorithms |
+| Scale | High Throughput Streams |
+| Performance | 35% Latency Reduction |
+| Security | Fraud Detection Pipeline |
+| Impact | Financial Risk Reduction |
 | Repository | Coming Soon |
-
-#### Highlights
-
-- Dynamic graph modeling
-- Incremental updates
-- Stream processing
-- Real-time fraud detection
 
 </details>
 
 <details>
 <summary><b>Deep Learning-Based Identification of Pediatric Cancer-Associated Genes</b></summary>
 
-### Overview
+### Description
 
-Developed a multi-omics deep learning framework integrating genomic and transcriptomic data.
+Multi-omics deep learning framework integrating genomic and transcriptomic datasets for biomedical discovery.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, TensorFlow, PCA |
-| Scale | Biomedical datasets |
-| Performance | Cross-validated models |
-| Security | Research-grade pipeline |
-| Impact | Healthcare AI |
+| Metric | Details |
+|---------|---------|
+| Stack | TensorFlow, Python |
+| Scale | Multi-Omics Datasets |
+| Performance | Cross-Validated Models |
+| Security | Research Data Compliance |
+| Impact | Biomedical AI Research |
 | Repository | Coming Soon |
-
-#### Highlights
-
-- Multi-omics integration
-- Deep neural networks
-- Regularization techniques
-- Biological feature extraction
 
 </details>
 
 <details>
 <summary><b>AI-Enhanced Smart Grid Optimization Framework</b></summary>
 
-### Overview
+### Description
 
-Created predictive energy management models using statistical learning and optimization.
+Predictive load forecasting and optimization framework for energy-efficient smart grids.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, Optimization, ML |
-| Scale | Smart Grid Systems |
-| Performance | Reduced operational cost |
-| Security | Constraint-aware optimization |
-| Impact | Sustainable Energy Systems |
+| Metric | Details |
+|---------|---------|
+| Stack | Python, Optimization |
+| Scale | Utility-Level Simulation |
+| Performance | Reduced Transmission Loss |
+| Security | Reliable Energy Operations |
+| Impact | Sustainable Infrastructure |
 | Repository | Coming Soon |
-
-#### Highlights
-
-- Load forecasting
-- Demand-response simulation
-- Convex optimization
-- Energy efficiency improvement
 
 </details>
 
 <details>
-<summary><b>AURA — Accessible Universal Recursive Artist</b></summary>
+<summary><b>AURA – Accessible Universal Recursive Artist</b></summary>
 
-### Overview
+### Description
 
-Research-focused multimodal AI platform utilizing Recursive Transformers and Vision-Language Models.
+Vision-Language AI system designed to improve accessibility through multimodal understanding and generation.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, PyTorch, Transformers |
-| Scale | Multimodal datasets |
-| Performance | Efficient PEFT training |
-| Security | Responsible AI framework |
-| Impact | Accessibility-focused AI |
+| Metric | Details |
+|---------|---------|
+| Stack | Transformers, LoRA, VLM |
+| Scale | Multi-Modal Dataset |
+| Performance | PEFT Optimization |
+| Security | Ethical AI Design |
+| Impact | Accessibility Technology |
 | Repository | In Development |
-
-#### Highlights
-
-- Vision-Language Models
-- LoRA Fine-Tuning
-- Accessibility-first design
-- Multimodal learning
 
 </details>
 
@@ -265,48 +235,43 @@ Research-focused multimodal AI platform utilizing Recursive Transformers and Vis
 ## Head of Public Relations
 ### ACM Student Chapter
 
-**Leadership & Community Building**
+**Leadership Role**
 
-- Led branding and outreach initiatives
-- Managed technical event promotion
-- Increased student engagement
-- Coordinated collaboration activities
+- Managed outreach initiatives
+- Organized technical events
+- Led branding and engagement campaigns
+- Coordinated student-industry interactions
 
 **Skills**
 
-`Leadership` `Communication` `Branding` `Team Management`
+`Leadership` `Communication` `Branding` `Community Building`
 
 ---
 
 ## Head of Design
 ### Neuron AI Club
 
-**Design & Innovation Leadership**
+**Leadership Role**
 
-- Led visual branding strategy
-- Created technical promotional content
-- Enhanced community visibility
+- Designed technical content
+- Led visual branding initiatives
+- Collaborated with AI-focused teams
 
 **Skills**
 
-`UI Design` `Branding` `Creativity` `Community Building`
+`Design Thinking` `Creative Strategy` `Team Leadership`
 
 ---
 
 # Achievements
 
-<div align="center">
-
 | Recognition | Details |
 |------------|---------|
-| 🏆 Startathon Winner | Overnight Hackathon Champion |
-| 🏊 National Swimmer | Competitive National-Level Athlete |
-| 🥇 Sports Captain | Department Sports Leadership |
-| 📄 Published Researcher | Multiple International Publications |
-| 🎯 AI Engineer | Built Real-World AI Solutions |
-| 🚀 Open Source Enthusiast | Continuous Learning & Contribution |
-
-</div>
+| 🏆 Startathon Hackathon Winner | Winner of Overnight Innovation Challenge |
+| 🏊 National Level Swimmer | Competitive National Athlete |
+| 🎯 Sports Captain | AIE Department Sports Captain |
+| 📄 Published Researcher | Multiple Conference Publications |
+| 🚀 Student Leader | ACM & Neuron AI Leadership Roles |
 
 ---
 
@@ -324,105 +289,89 @@ Research-focused multimodal AI platform utilizing Recursive Transformers and Vis
 
 ## AWS
 
-![](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws)
+![AWS](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws)
 
-## Google Cloud
+## Google
 
-![](https://img.shields.io/badge/Google%20Cloud-Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=googlecloud)
+![Google](https://img.shields.io/badge/Google-Cloud%20Cybersecurity-4285F4?style=for-the-badge&logo=googlecloud)
 
 ## MATLAB
 
-![](https://img.shields.io/badge/MATLAB-Image%20Processing%20Onramp-orange?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-Image%20Processing%20Onramp-orange?style=for-the-badge)
 
-![](https://img.shields.io/badge/MATLAB-Computer%20Vision%20Onramp-red?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-Computer%20Vision%20Onramp-orange?style=for-the-badge)
 
 ---
 
 # Coding Profiles
 
-<div align="center">
+<p align="center">
 
-<a href="#">
-<img src="https://img.shields.io/badge/LeetCode-Solving%20DSA-orange?style=for-the-badge&logo=leetcode"/>
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Problem%20Solving-green?style=for-the-badge&logo=geeksforgeeks"/>
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Coding%20Practice-2F8D46?style=for-the-badge&logo=geeksforgeeks"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-Certified%20Programmer-brightgreen?style=for-the-badge&logo=hackerrank"/>
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-Programming-00EA64?style=for-the-badge&logo=hackerrank"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-brown?style=for-the-badge"/>
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-Competitive%20Coding-5B4638?style=for-the-badge"/>
 </a>
 
-</div>
+</p>
 
 ---
 
 # GitHub Analytics
 
-<div align="center">
+<p align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=avinashpala19&show_icons=true&theme=tokyonight&hide_border=true"/>
 
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=avinashpala19&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avinashpala19&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=avinashpala19&theme=tokyonight&hide_border=true"/>
-
-</div>
+</p>
 
 ---
 
 # GitHub Trophies
 
-<div align="center">
+<p align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=avinashpala19&theme=tokyonight&no-frame=true&margin-w=15&row=2&column=4"/>
 
-</div>
+</p>
 
 ---
 
 # Contribution Activity
 
-<div align="center">
+<p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=avinashpala19&theme=tokyo-night&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
 # Contribution Snake
 
-<div align="center">
-
-```yaml
-# Create using GitHub Actions
-
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-```
+<p align="center">
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
-</div>
+</p>
 
 ---
 
@@ -431,25 +380,25 @@ jobs:
 ```yaml
 Learning:
   - Advanced Machine Learning
-  - Distributed Systems
+  - Large Language Models
+  - System Design
   - MLOps
-  - Cloud Native Engineering
 
 Building:
-  - Carbon-Aware Computing Systems
-  - Healthcare AI Models
-  - AI Accessibility Solutions
+  - AURA Vision Language Model
+  - AI Research Projects
+  - Open Source Contributions
 
 Exploring:
   - Agentic AI
-  - Vision Language Models
-  - Generative AI
   - Multi-Agent Systems
+  - Generative AI
+  - Cloud Native AI
 
 Open_To:
-  - AI/ML Internships
-  - Software Engineering Roles
+  - AI Engineer Internships
   - Research Opportunities
+  - Software Engineering Roles
   - Open Source Collaboration
 ```
 
@@ -457,28 +406,28 @@ Open_To:
 
 # Connect
 
-<div align="center">
+<p align="center">
 
 <a href="mailto:avinashpala19@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-avinashpala19%40gmail.com-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://linkedin.com/in/avinash-pala-033241227">
-<img src="https://img.shields.io/badge/LinkedIn-Avinash%20Pala-0A66C2?style=for-the-badge&logo=linkedin"/>
+<a href="https://www.linkedin.com/in/avinash-pala-033241227">
+<img src="https://img.shields.io/badge/LinkedIn-Network-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/avinashpala19">
-<img src="https://img.shields.io/badge/GitHub-avinashpala19-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
-</div>
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+<i>"Building intelligent systems that transform research into real-world impact."</i>
+</p>
 
-### *"Building intelligent systems that create measurable impact."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4F46E5,50:7C3AED,100:A855F7"/>
-
-</div>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4F46E5,50:7C3AED,100:8B5CF6"/>
+</p>
